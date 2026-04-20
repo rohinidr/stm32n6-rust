@@ -1,0 +1,10 @@
+/workspaces/rust/blinky/target/release/deps/embassy_executor_macros-2b59fda7f93a03e6.d: /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/lib.rs /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/macros/mod.rs /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/macros/main.rs /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/macros/task.rs /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/util.rs /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/../README.md
+
+/workspaces/rust/blinky/target/release/deps/libembassy_executor_macros-2b59fda7f93a03e6.so: /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/lib.rs /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/macros/mod.rs /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/macros/main.rs /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/macros/task.rs /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/util.rs /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/../README.md
+
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/lib.rs:
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/macros/mod.rs:
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/macros/main.rs:
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/macros/task.rs:
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/util.rs:
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-executor-macros-0.7.0/src/../README.md:

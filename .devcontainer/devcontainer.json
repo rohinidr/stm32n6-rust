@@ -1,7 +1,7 @@
 {
   "name": "STM32N6570-DK Rust",
   "image": "mcr.microsoft.com/devcontainers/rust:latest",
-  "workspaceFolder": "/workspaces/stm32n6",
+  "workspaceFolder": "/workspaces/rust",
   "features": {
     "ghcr.io/devcontainers/features/github-cli:1": {},
     "ghcr.io/devcontainers/features/git:1": {},
@@ -21,6 +21,20 @@
       }
     }
   },
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y gcc-arm-none-eabi gdb-multiarch openocd libusb-1.0-0 && rustup target add thumbv8m.main-none-eabihf && npm install -g @anthropic-ai/claude-code",
-  "remoteUser": "vscode"
+  "postCreateCommand": "sudo DEBIAN_FRONTEND=noninteractive apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y gcc-arm-none-eabi gdb-multiarch openocd libusb-1.0-0 && rustup target add thumbv8m.main-none-eabihf",
+  "postStartCommand": "npm install -g @anthropic-ai/claude-code || true",
+  "remoteUser": "vscode",
+
+    "mounts": [
+        "source=/home/rohini/STMicroelectronics/STM32Cube/STM32CubeProgrammer,target=/home/vscode/STMicroelectronics/STM32Cube/STM32CubeProgrammer,type=bind,consistency=cached",
+        "source=/home/rohini/st/stm32cubeide_2.1.0/plugins/com.st.stm32cube.ide.mcu.externaltools.cubeprogrammer.linux64_2.2.400.202601091506/tools/bin,target=/home/vscode/stm32-signing/bin,type=bind,consistency=cached"
+    ],
+    "runArgs": [
+        "--privileged",
+        "-v", "/dev/bus/usb:/dev/bus/usb"
+    ],
+    // Optional: Ensure the non-root user in your container can access the device
+    //"remoteUser": "vscode", 
+   // "postCreateCommand": "sudo usermod -a -G plugdev vscode" 
+}
 }

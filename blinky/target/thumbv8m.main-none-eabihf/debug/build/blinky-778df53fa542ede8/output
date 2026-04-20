@@ -1,0 +1,2 @@
+cargo:rustc-link-search=/workspaces/rust/blinky/target/thumbv8m.main-none-eabihf/debug/build/blinky-778df53fa542ede8/out
+cargo:rerun-if-changed=memory.x

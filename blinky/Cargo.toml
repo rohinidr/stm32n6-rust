@@ -1,0 +1,16 @@
+[package]
+name = "blinky"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Bare-metal test: embassy stripped out to isolate boot issues
+cortex-m = { version = "0.7", features = ["critical-section-single-core"] }
+cortex-m-rt = "0.7"
+panic-halt = "0.2"
+
+[profile.release]
+debug = true
+opt-level = "s"
+lto = true
+codegen-units = 1

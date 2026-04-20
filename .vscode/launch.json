@@ -1,0 +1,42 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Blinky (OpenOCD Recovery)",
+            "type": "cortex-debug",
+            "request": "attach",
+            "servertype": "external",
+            "gdbPath": "gdb-multiarch",
+            "gdbTarget": "localhost:3333",
+            "cwd": "${workspaceFolder}/blinky",
+            "executable": "${workspaceFolder}/blinky/target/thumbv8m.main-none-eabihf/debug/blinky",
+            "overrideAttachCommands": [
+                "set mem inaccessible-by-default off",
+                "monitor echo --- GDB Attached: Clearing STM32N6 Faults ---",
+                "monitor stm32n6x.dap dpreg 0 0x1E",
+                "monitor catch { stm32n6x.cpu arp_examine }",
+                "monitor halt"
+            ],
+            "postAttachCommands": [
+                "load"
+            ],
+            "showDevDebugOutput": "parsed"
+        },
+        {
+            "name": "Debug Blinky (ST-LINK GDB Server)",
+            "type": "cortex-debug",
+            "request": "attach",
+            "servertype": "stlink",
+            "stlinkPath": "/home/vscode/.local/share/stm32cube/bundles/stlink-gdbserver/7.13.0+st.3/bin/ST-LINK_gdbserver",
+            "stm32cubeprogrammer": "/home/vscode/STMicroelectronics/STM32Cube/STM32CubeProgrammer",
+            "gdbPath": "gdb-multiarch",
+            "cwd": "${workspaceFolder}/blinky",
+            "executable": "${workspaceFolder}/blinky/target/thumbv8m.main-none-eabihf/debug/blinky",
+            "serverArgs": ["-g"],
+            "postAttachCommands": [
+                "set mem inaccessible-by-default off"
+            ],
+            "showDevDebugOutput": "parsed"
+        }
+    ]
+}
